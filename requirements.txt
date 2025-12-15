@@ -4,3 +4,4 @@ numpy
 matplotlib
 plotly
 streamlit-plotly-events
+scipy
